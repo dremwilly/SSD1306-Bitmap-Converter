@@ -262,3 +262,4 @@ Ersetzen.
 | `src/BitmapConverter/Core` | Konvertierung, C-Parser, Zeichenfunktionen, Bildliste und alle Texte (`Texts.cs`). Unabhängig von der Oberfläche. |
 | `src/BitmapConverter` | WinForms-Oberfläche |
 
+[Buy me a coffee](https://buymeacoffee.com/Dremwilly)
