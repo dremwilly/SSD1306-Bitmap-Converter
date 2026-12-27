@@ -1,7 +1,7 @@
 <Solution>
   <Configurations>
-    <Platform Name="ARM64" />
     <Platform Name="x64" />
+    <Platform Name="ARM64" />    
   </Configurations>
   <Project Path="src/BitmapConverter/SSD1306 BitmapConverter.csproj">
     <Platform Solution="*|x64" Project="x64" />
