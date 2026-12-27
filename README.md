@@ -30,7 +30,6 @@ and lets you edit them with the intergarted Editor. The user interface is availa
 
 ```
 dotnet build BitmapConverter.slnx -c Release
-dotnet test BitmapConverter.slnx -c Release
 ```
 
 The program is then located at
@@ -156,7 +155,6 @@ Englisch.
 
 ```
 dotnet build BitmapConverter.slnx -c Release
-dotnet test BitmapConverter.slnx -c Release
 ```
 
 Das Programm liegt danach unter
