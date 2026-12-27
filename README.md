@@ -28,8 +28,13 @@ and lets you edit them with the intergarted Editor. The user interface is availa
 
 ### Build and run
 
+for x64: 
 ```
-dotnet build BitmapConverter.slnx -c Release
+dotnet build BitmapConverter.slnx  /p:Platform="x64" -c Release
+```
+for ARM64: 
+```
+dotnet build BitmapConverter.slnx  /p:Platform="ARM64" -c Release
 ```
 
 The program is then located at
@@ -153,8 +158,13 @@ Englisch.
 
 ### Bauen und starten
 
+für x64: 
 ```
-dotnet build BitmapConverter.slnx -c Release
+dotnet build BitmapConverter.slnx  /p:Platform="x64" -c Release
+```
+für ARM64: 
+```
+dotnet build BitmapConverter.slnx  /p:Platform="ARM64" -c Release
 ```
 
 Das Programm liegt danach unter
